@@ -30,21 +30,12 @@ The project compares several approaches to predicting the next day's temperature
 
 The baseline model and Model C were evaluated on the held-out test set using Mean Absolute Error (MAE) and Mean Squared Error (MSE).
 
-
-
-| Model                       | MAE (deg C) | MSE (deg C²) |
-
-|-----------------------------|-------------|--------------|
-
-| Baseline Model              |    **1.918**    |     6.891    |
-
-| Model C (Linear Regression) |    1.974    |     **6.290**    |
-
-
+|Model|MAE (°C)|MSE (°C²)|
+|-|-:|-:|
+|Baseline Model|**1.918**|6.891|
+|Model C (Linear Regression)|1.974|**6.290**|
 
 The baseline model achieved a slightly lower MAE, while Model C achieved a lower MSE. Both methods generally followed the actual temperature trends, although larger prediction errors occurred during sudden temperature changes.
-
-
 
 Overall, adding recent temperature trends did not consistently improve next-day temperature predictions compared with the baseline model. However, Model C's lower MSE suggests that the additional features may help reduce some larger prediction errors.
 
