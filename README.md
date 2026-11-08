@@ -21,10 +21,10 @@ The project compares several approaches to predicting the next day's temperature
 
 ## Project Notebooks
 
-* `01\_weather\_data\_exploration.ipynb` - Exploratory data analysis
-* `02\_feature\_engineering.ipynb` - Feature engineering and data preparation
-* `03\_model\_training.ipynb` - Model training
-* `04\_model\_evaluation.ipynb` - Model evaluation and results
+* `01\\\_weather\\\_data\\\_exploration.ipynb` - Exploratory data analysis
+* `02\\\_feature\\\_engineering.ipynb` - Feature engineering and data preparation
+* `03\\\_model\\\_training.ipynb` - Model training
+* `04\\\_model\\\_evaluation.ipynb` - Model evaluation and results
 
 ## Results
 
@@ -32,13 +32,13 @@ The baseline model and Model C were evaluated on the held-out test set using Mea
 
 
 
-| Model | MAE (deg C) | MSE (deg C²) |
+| Model                       | MAE (deg C) | MSE (deg C²) |
 
-|---|---:|---:|
+|-----------------------------|-------------|--------------|
 
-| baseline model | \*\*1.918\*\* | 6.891 |
+| Baseline Model              |    **1.918**    |     6.891    |
 
-| Model C (Linear Regression) | 1.974 | \*\*6.290\*\* |
+| Model C (Linear Regression) |    1.974    |     **6.290**    |
 
 
 
