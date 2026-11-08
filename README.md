@@ -21,10 +21,10 @@ The project compares several approaches to predicting the next day's temperature
 
 ## Project Notebooks
 
-* `01\\\_weather\\\_data\\\_exploration.ipynb` - Exploratory data analysis
-* `02\\\_feature\\\_engineering.ipynb` - Feature engineering and data preparation
-* `03\\\_model\\\_training.ipynb` - Model training
-* `04\\\_model\\\_evaluation.ipynb` - Model evaluation and results
+* `01\_weather\_data\_exploration.ipynb` - Exploratory data analysis
+* `02\_feature\_engineering.ipynb` - Feature engineering and data preparation
+* `03\_model\_training.ipynb` - Model training
+* `04\_model\_evaluation.ipynb` - Model evaluation and results
 
 ## Results
 
